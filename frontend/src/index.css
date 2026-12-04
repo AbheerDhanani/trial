@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1ede4;
+  --text-primary: #13221f;
+  --text-secondary: #415550;
+  --border-subtle: #ded8ca;
+  --accent-teal: #0f5c4d;
+  --accent-saffron: #b85614;
+}
+
+.dark {
+  --bg-page: #0e1513;
+  --bg-surface: #16211e;
+  --bg-subtle: #1e2c28;
+  --text-primary: #f2f5f3;
+  --text-secondary: #b4c5bf;
+  --border-subtle: #2b3d37;
+  --accent-teal: #2ea88e;
+  --accent-saffron: #e68a3e;
+}
+
+html.high-contrast {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f0f0f0;
+  --text-primary: #000000;
+  --text-secondary: #111111;
+  --border-subtle: #000000;
+}
+
+html.dark.high-contrast {
+  --bg-page: #000000;
+  --bg-surface: #000000;
+  --bg-subtle: #111111;
+  --text-primary: #ffffff;
+  --text-secondary: #f3f3f3;
+  --border-subtle: #ffffff;
+}
+
+html[data-text-size="large"] {
+  font-size: 18px;
+}
+
+html[data-text-size="xl"] {
+  font-size: 20px;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+*:focus-visible {
+  outline: 3px solid #d97706;
+  outline-offset: 2px;
+}
+
+html.high-contrast *:focus-visible {
+  outline: 3px solid #ffcc00;
+  outline-offset: 2px;
+}
