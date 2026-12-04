@@ -1,0 +1,149 @@
+{
+  "id": "nsp-pre-matric-minority",
+  "name": {
+    "en": "Pre-Matric Scholarship Scheme for Minorities",
+    "mr": "अल्पसंख्याक विद्यार्थ्यांसाठी मॅट्रिकपूर्व शिष्यवृत्ती",
+    "hi": "अल्पसंख्यक छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति योजना"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "minority",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Minority Affairs",
+  "description": {
+    "en": "Supports notified minority community students in Classes 9 and 10 (after recent guidelines revision restricting to Classes 9–10).",
+    "mr": "अधिसूचित अल्पसंख्याक समुदायातील इयत्ता ९वी व १०वी मधील विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+    "hi": "अधिसूचित अल्पसंख्यक समुदाय के कक्षा 9 और 10 के छात्रों के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 100000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "is_minority",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Belongs to a notified Minority community",
+          "mr": "अधिसूचित अल्पसंख्याक समुदायातील आहे",
+          "hi": "अधिसूचित अल्पसंख्यक समुदाय से संबंधित है"
+        }
+      },
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "class_9_10"
+        ],
+        "label": {
+          "en": "Studying in Class 9 or Class 10",
+          "mr": "इयत्ता ९वी किंवा १०वी मध्ये शिक्षण घेत आहे",
+          "hi": "कक्षा 9 या कक्षा 10 में अध्ययनरत"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 50,
+        "label": {
+          "en": "≥ 50% marks in previous exam",
+          "mr": "मागील परीक्षेत किमान ५०% गुण",
+          "hi": "पिछली परीक्षा में न्यूनतम 50% अंक"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": null,
+    "min": 1000,
+    "max": 10700,
+    "frequency": "annual",
+    "calculation_method": "Admission/tuition fee reimbursement + maintenance allowance",
+    "notes": {
+      "en": "Check official NSP portal for current year disbursement norms & state caps.",
+      "mr": "सद्यस्थितीसाठी अधिकृत NSP पोर्टल तपासा.",
+      "hi": "वर्तमान दरों के लिए आधिकारिक NSP पोर्टल देखें।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 1500000,
+    "uptake_tier": "high",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Minority Community Self-Declaration / Certificate",
+      "mr": "अल्पसंख्याक समुदाय स्व-घोषणापत्र / प्रमाणपत्र",
+      "hi": "अल्पसंख्यक समुदाय स्व-घोषणा / प्रमाण पत्र"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-11-30",
+    "status": "closed",
+    "typical_window": "June – November"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://scholarships.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

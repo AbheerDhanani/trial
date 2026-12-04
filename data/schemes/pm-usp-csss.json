@@ -1,0 +1,162 @@
+{
+  "id": "pm-usp-csss",
+  "name": {
+    "en": "PM-USP Central Sector Scheme of Scholarship for College and University Students (CSSS)",
+    "mr": "PM-USP महाविद्यालय व विद्यापीठ विद्यार्थ्यांसाठी केंद्रीय क्षेत्र शिष्यवृत्ती (CSSS)",
+    "hi": "PM-USP कॉलेज और विश्वविद्यालय के छात्रों के लिए केंद्रीय क्षेत्र छात्रवृत्ति (CSSS)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "general",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Department of Higher Education, Ministry of Education",
+  "description": {
+    "en": "Merit scholarship for students above the 80th percentile in Class 12 board exams pursuing regular college/university courses.",
+    "mr": "इयत्ता १२वी मध्ये ८० पर्सेंटाईलपेक्षा जास्त गुण मिळवणाऱ्या महाविद्यालयीन विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+    "hi": "कक्षा 12 में 80वें पर्सेंटाइल से ऊपर अंक लाने वाले कॉलेज छात्रों के लिए मेधा छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 450000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "ug",
+          "pg",
+          "professional"
+        ],
+        "label": {
+          "en": "Enrolled in UG, PG, or Professional degree course",
+          "mr": "पदवी, पदव्युत्तर किंवा व्यावसायिक अभ्यासक्रमास प्रवेशित",
+          "hi": "स्नातक, स्नातकोत्तर या व्यावसायिक पाठ्यक्रम में नामांकित"
+        }
+      },
+      {
+        "operator": "OR",
+        "rules": [
+          {
+            "field": "last_exam_percentile",
+            "operator": "greater_than_or_equal",
+            "value": 80,
+            "label": {
+              "en": "Class 12 percentile ≥ 80th percentile",
+              "mr": "१२वी पर्सेंटाईल ≥ ८०",
+              "hi": "कक्षा 12 पर्सेंटाइल ≥ 80"
+            }
+          },
+          {
+            "field": "last_exam_percentage",
+            "operator": "greater_than_or_equal",
+            "value": 80,
+            "label": {
+              "en": "≥ 80% in qualifying exam (proxy for top 20% board cutoff)",
+              "mr": "मागील परीक्षेत ≥ ८०% गुण",
+              "hi": "योग्यता परीक्षा में ≥ 80% अंक"
+            }
+          }
+        ],
+        "label": {
+          "en": "Above 80th percentile in Class 12 board exam",
+          "mr": "इ. १२वी मध्ये ८० पर्सेंटाईलपेक्षा अधिक",
+          "hi": "कक्षा 12 बोर्ड में 80वें पर्सेंटाइल से अधिक"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 12000,
+    "min": 12000,
+    "max": 20000,
+    "frequency": "annual",
+    "calculation_method": "₹12,000/yr for first 3 years of UG, ₹20,000/yr for PG / 4th-5th yr professional courses",
+    "notes": {
+      "en": "₹12,000/year for UG (years 1–3) and ₹20,000/year for PG / 4th–5th year integrated courses.",
+      "mr": "पदवी (पहिली ३ वर्षे) ₹१२,०००/वर्ष आणि पदव्युत्तर साठी ₹२०,०००/वर्ष.",
+      "hi": "स्नातक (प्रथम 3 वर्ष) ₹12,000/वर्ष एवं स्नातकोत्तर के लिए ₹20,000/वर्ष।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 82000,
+    "uptake_tier": "high",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-12-31",
+    "status": "open",
+    "typical_window": "June – December (Check NSP for fresh/renewal cutoff)"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://scholarships.gov.in/",
+    "https://www.education.gov.in/"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "gj-mukhyamantri-kisan-sahay",
+  "name": {
+    "en": "Mukhyamantri Kisan Sahay Yojana (Gujarat)",
+    "mr": "मुख्यमंत्री किसान सहाय योजना (गुजरात)",
+    "hi": "मुख्यमंत्री किसान सहाय योजना (गुजरात)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "insurance",
+    "general"
+  ],
+  "benefit_type": "grant",
+  "ministry": "Agriculture, Farmers Welfare and Co-operation Department, Gujarat",
+  "description": {
+    "en": "Premium-free Kharif crop loss compensation (drought, excess rain, unseasonal rain) for Khatedar farmers in Gujarat.",
+    "mr": "गुजरातमधील शेतकऱ्यांना अतिवृष्टी/दुष्काळामुळे झालेल्या खरीप पीक नुकसानीसाठी मोफत भरपाई.",
+    "hi": "गुजरात के किसानों को सूखा/अतिवृष्टि से खरीफ फसल नुकसान पर बिना प्रीमियम मुआवजा।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "owns_land",
+    "operator": "boolean",
+    "value": true,
+    "label": {
+      "en": "Owns cultivable agricultural land",
+      "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+      "hi": "स्वयं की कृषि योग्य भूमि है"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 100000,
+    "min": 20000,
+    "max": 100000,
+    "frequency": "seasonal",
+    "calculation_method": "₹20,000/ha (33%–60% loss) or ₹25,000/ha (>60% loss) up to 4 hectares",
+    "notes": {
+      "en": "Up to ₹25,000/ha for up to 4 hectares (max ₹1,00,000) without any premium.",
+      "mr": "४ हेक्टरपर्यंत प्रती हेक्टर ₹२५,००० पर्यंत भरपाई.",
+      "hi": "अधिकतम 4 हेक्टेयर तक ₹25,000/हेक्टेयर सहायता।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 500000,
+    "uptake_tier": "high",
+    "dataset_source": "https://www.myscheme.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via i-Khedut / Digital Gujarat portal when calamity-affected talukas are notified.",
+    "mr": "अधिसूचित तालुक्यांसाठी i-Khedut / Digital Gujarat पोर्टलवर अर्ज करा.",
+    "hi": "अधिसूचित तालुकों के लिए i-Khedut / Digital Gujarat पोर्टल पर आवेदन करें।"
+  },
+  "official_url": "https://ikhedut.gujarat.gov.in/",
+  "guidelines_url": "https://ikhedut.gujarat.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Triggered on Kharif natural calamity notification"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://ikhedut.gujarat.gov.in/"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "aicte-saksham",
+  "name": {
+    "en": "AICTE Saksham Scholarship Scheme for Specially-Abled Students",
+    "mr": "AICTE सक्षम शिष्यवृत्ती योजना (दिव्यांग तांत्रिक विद्यार्थ्यांसाठी)",
+    "hi": "AICTE सक्षम छात्रवृत्ति योजना (दिव्यांग तकनीकी छात्रों के लिए)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "pwd",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "All India Council for Technical Education (AICTE)",
+  "description": {
+    "en": "Encourages students with ≥40% disability to pursue AICTE-approved technical Degree or Diploma education.",
+    "mr": "AICTE मान्यताप्राप्त तांत्रिक पदवी किंवा डिप्लोमा करणाऱ्या ≥४०% दिव्यांग विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+    "hi": "AICTE अनुमोदित तकनीकी डिग्री/डिप्लोमा करने वाले ≥40% दिव्यांग छात्रों के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": true,
+    "min_percentage": 40,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 800000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "iti_diploma",
+          "professional",
+          "ug"
+        ],
+        "label": {
+          "en": "Technical Degree or Diploma course",
+          "mr": "तांत्रिक पदवी किंवा डिप्लोमा",
+          "hi": "तकनीकी डिग्री या डिप्लोमा"
+        }
+      },
+      {
+        "field": "institution_type",
+        "operator": "in",
+        "value": [
+          "government",
+          "recognized_private",
+          "premier_notified"
+        ],
+        "label": {
+          "en": "AICTE-approved institution",
+          "mr": "AICTE मान्यताप्राप्त संस्था",
+          "hi": "AICTE अनुमोदित संस्थान"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 50000,
+    "min": 50000,
+    "max": 50000,
+    "frequency": "annual",
+    "calculation_method": "Lump-sum ₹50,000 per annum",
+    "notes": {
+      "en": "₹50,000/year lump-sum for tuition, books, assistive software/hardware, and equipment.",
+      "mr": "शुल्क, पुस्तके आणि उपकरणांसाठी ₹५०,०००/वर्ष एकरकमी मदत.",
+      "hi": "शुल्क, पुस्तक एवं उपकरणों के लिए ₹50,000 प्रति वर्ष एकमुश्त।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 2000,
+    "uptake_tier": "specialized",
+    "dataset_source": "https://www.aicte-india.org/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "UDID Card / Disability Certificate (≥ 40% benchmark disability)",
+      "mr": "UDID कार्ड / दिव्यांग प्रमाणपत्र (किमान ४०%)",
+      "hi": "UDID कार्ड / दिव्यांग प्रमाण पत्र (न्यूनतम 40%)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-12-31",
+    "status": "open",
+    "typical_window": "June – December on NSP"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.aicte-india.org/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

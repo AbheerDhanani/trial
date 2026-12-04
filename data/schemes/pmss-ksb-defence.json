@@ -1,0 +1,145 @@
+{
+  "id": "pmss-ksb-defence",
+  "name": {
+    "en": "Prime Minister's Scholarship Scheme (PMSS - Kendriya Sainik Board)",
+    "mr": "पंतप्रधान शिष्यवृत्ती योजना (माजी सैनिक पाल्यांसाठी - KSB)",
+    "hi": "प्रधानमंत्री छात्रवृत्ति योजना (पूर्व सैनिक आश्रित - KSB)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "general"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Kendriya Sainik Board, Ministry of Defence",
+  "description": {
+    "en": "Supports dependent wards and widows of ex-servicemen / ex-Coast Guard personnel pursuing professional degree courses.",
+    "mr": "माजी सैनिक व तटरक्षक दलातील कर्मचाऱ्यांच्या पाल्यांसाठी व्यावसायिक पदवी शिष्यवृत्ती.",
+    "hi": "पूर्व सैनिकों और तटरक्षक कर्मियों के आश्रितों के व्यावसायिक डिग्री पाठ्यक्रम के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "ward_of_ex_serviceman",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Dependent ward/widow of Ex-Serviceman / CAPF / RPF",
+          "mr": "माजी सैनिक / CAPF / RPF कर्मचाऱ्याचे पाल्य",
+          "hi": "पूर्व सैनिक / CAPF / RPF के आश्रित"
+        }
+      },
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "professional",
+          "ug"
+        ],
+        "label": {
+          "en": "Recognized professional degree course",
+          "mr": "मान्यताप्राप्त व्यावसायिक पदवी",
+          "hi": "मान्यता प्राप्त व्यावसायिक डिग्री"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 60,
+        "label": {
+          "en": "≥ 60% marks in Minimum Entry Qualification (10+2/Diploma)",
+          "mr": "प्रवेश पात्रता परीक्षेत किमान ६०% गुण",
+          "hi": "प्रवेश योग्यता परीक्षा में न्यूनतम 60% अंक"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 3000,
+    "min": 2500,
+    "max": 3000,
+    "frequency": "monthly",
+    "calculation_method": "₹2,500/month (Boys) and ₹3,000/month (Girls) paid annually",
+    "notes": {
+      "en": "₹2,500/month for boys and ₹3,000/month for girls.",
+      "mr": "मुलांसाठी ₹२,५००/महिना आणि मुलींसाठी ₹३,०००/महिना.",
+      "hi": "छात्रों को ₹2,500/माह और छात्राओं को ₹3,000/माह।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 5500,
+    "uptake_tier": "medium",
+    "dataset_source": "https://www.myscheme.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply online via ksb.gov.in (Ministry of Defence) or scholarships.gov.in for CAPF/RPF.",
+    "mr": "ksb.gov.in किंवा CAPF/RPF साठी scholarships.gov.in वर अर्ज करा.",
+    "hi": "ksb.gov.in या CAPF/RPF के लिए scholarships.gov.in पर आवेदन करें।"
+  },
+  "official_url": "https://www.myscheme.gov.in/",
+  "guidelines_url": "https://www.myscheme.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually October – November / Check ksb.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://scholarships.gov.in/"
+  ]
+}

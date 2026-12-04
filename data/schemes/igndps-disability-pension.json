@@ -1,0 +1,107 @@
+{
+  "id": "igndps-disability-pension",
+  "name": {
+    "en": "Indira Gandhi National Disability Pension Scheme (IGNDPS - NSAP)",
+    "mr": "इंदिरा गांधी राष्ट्रीय दिव्यांग निवृत्तीवेतन योजना (IGNDPS)",
+    "hi": "इंदिरा गांधी राष्ट्रीय दिव्यांग पेंशन योजना (IGNDPS)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "pwd",
+    "pension",
+    "income"
+  ],
+  "benefit_type": "pension",
+  "ministry": "Ministry of Rural Development (NSAP)",
+  "description": {
+    "en": "Monthly social security pension for BPL citizens (including rural farmers/labourers) aged 18+ with severe (≥80%) disability.",
+    "mr": "दारिद्र्यरेषेखालील आणि ≥८०% तीव्र दिव्यांगत्व असलेल्या नागरिकांसाठी मासिक पेन्शन.",
+    "hi": "बीपीएल परिवार के ≥80% गंभीर दिव्यांगता वाले 18+ नागरिकों के लिए मासिक पेंशन।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": true,
+    "min_percentage": 80,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": 50000,
+  "eligibility": {
+    "field": "disability_percentage",
+    "operator": "greater_than_or_equal",
+    "value": 80,
+    "label": {
+      "en": "Severe / multiple disability ≥ 80% & BPL family",
+      "mr": "≥ ८०% तीव्र दिव्यांगत्व व दारिद्र्यरेषेखालील कुटुंब",
+      "hi": "≥ 80% गंभीर दिव्यांगता और बीपीएल परिवार"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 300,
+    "min": 300,
+    "max": 500,
+    "frequency": "monthly",
+    "calculation_method": "Central share ₹300/mo (age 18–79) or ₹500/mo (80+) + state top-up",
+    "notes": {
+      "en": "Central pension ₹300/month (₹500/mo for 80+), often topped up by state governments.",
+      "mr": "केंद्र हिस्सा ₹३००/महिना (८०+ साठी ₹५००) अधिक राज्य निधी.",
+      "hi": "केंद्रीय हिस्सा ₹300/माह (80+ के लिए ₹500) + राज्य टॉप-अप।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 1100000,
+    "uptake_tier": "high",
+    "dataset_source": "https://nsap.nic.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "UDID Card / Disability Certificate (≥ 40% benchmark disability)",
+      "mr": "UDID कार्ड / दिव्यांग प्रमाणपत्र (किमान ४०%)",
+      "hi": "UDID कार्ड / दिव्यांग प्रमाण पत्र (न्यूनतम 40%)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via Gram Panchayat / Tehsil Social Welfare Office or UMANG / myScheme.",
+    "mr": "ग्रामपंचायत / तहसील कार्यालय किंवा UMANG अ‍ॅपवरून अर्ज करा.",
+    "hi": "ग्राम पंचायत / तहसील कार्यालय या UMANG ऐप से आवेदन करें।"
+  },
+  "official_url": "https://www.myscheme.gov.in/",
+  "guidelines_url": "https://www.myscheme.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round local social welfare submission"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://nsap.nic.in/"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "smam-mechanization",
+  "name": {
+    "en": "Sub-Mission on Agricultural Mechanization (SMAM)",
+    "mr": "कृषी यांत्रिकीकरण उपअभियान (SMAM - अवजारे अनुदान)",
+    "hi": "कृषि यंत्रीकरण उप-मिशन (SMAM - मशीनरी सब्सिडी)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "mechanization",
+    "subsidy"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "description": {
+    "en": "Provides 40% to 50% (and up to 80% for CHCs/FPOs/drones) subsidy for purchasing tractors, power tillers, and agricultural implements.",
+    "mr": "ट्रॅक्टर, पॉवर टिलर, रोटाव्हेटर व कृषी अवजारे खरेदीसाठी ४०% ते ५०% अनुदान.",
+    "hi": "ट्रैक्टर, पावर टिलर एवं कृषि यंत्रों की खरीद पर 40% से 50% सब्सिडी।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "owns_land",
+    "operator": "boolean",
+    "value": true,
+    "label": {
+      "en": "Owns cultivable agricultural land",
+      "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+      "hi": "स्वयं की कृषि योग्य भूमि है"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "subsidy_percent",
+    "calculation_method": "50% subsidy for SC/ST/Small & Marginal/Women farmers; 40% for others (subject to component ceiling)",
+    "notes": {
+      "en": "40%–50% individual machinery subsidy (confirm component-wise INR ceiling on agrimachinery.nic.in / state portal).",
+      "mr": "प्रवर्गानुसार ४०%–५०% अनुदान (उपकरणनिहाय मर्यादेनुसार).",
+      "hi": "श्रेणी के अनुसार 40%–50% सब्सिडी (उपकरण-वार सीमा के अधीन)।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 300000,
+    "uptake_tier": "high",
+    "dataset_source": "https://agrimachinery.nic.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply through agrimachinery.nic.in or your state MahaDBT / state agriculture portal.",
+    "mr": "agrimachinery.nic.in किंवा महाडीबीटी पोर्टलवर अर्ज करा.",
+    "hi": "agrimachinery.nic.in या राज्य कृषि पोर्टल पर आवेदन करें।"
+  },
+  "official_url": "https://agrimachinery.nic.in/",
+  "guidelines_url": "https://agrimachinery.nic.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "State lottery / FCFS cycles"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://agrimachinery.nic.in/",
+    "https://agriwelfare.gov.in/"
+  ]
+}

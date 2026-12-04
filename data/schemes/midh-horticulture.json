@@ -1,0 +1,118 @@
+{
+  "id": "midh-horticulture",
+  "name": {
+    "en": "Mission for Integrated Development of Horticulture (MIDH)",
+    "mr": "एकात्मिक फलोत्पादन विकास अभियान (MIDH)",
+    "hi": "एकीकृत बागवानी विकास मिशन (MIDH)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "horticulture",
+    "subsidy"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "description": {
+    "en": "Subsidizes fruit orchards, protected cultivation (polyhouse/shadenet), pack houses, and post-harvest horticulture units.",
+    "mr": "फळबाग, पॉलीहाऊस, शेडनेट आणि पॅक हाऊस उभारणीसाठी केंद्रीय अनुदान.",
+    "hi": "फलों के बाग, पॉलीहाउस, शेडनेट और पैक हाउस के लिए केंद्रीय सब्सिडी।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "owns_land",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Owns cultivable agricultural land",
+          "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+          "hi": "स्वयं की कृषि योग्य भूमि है"
+        }
+      },
+      {
+        "field": "crop_types",
+        "operator": "contains_any",
+        "value": [
+          "horticulture"
+        ],
+        "label": {
+          "en": "Cultivating fruits, vegetables, flowers, or horticulture",
+          "mr": "फळबाग / भाजीपाला / फुले शेती",
+          "hi": "फल, सब्जी या बागवानी खेती"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "subsidy_percent",
+    "calculation_method": "40%–50% cost-norm subsidy depending on component and area",
+    "notes": {
+      "en": "40%–50% subsidy as per NHB/MIDH cost norms; check midh.gov.in.",
+      "mr": "घटकानुसार ४०% ते ५०% अनुदान.",
+      "hi": "घटक के अनुसार 40% से 50% सब्सिडी।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 250000,
+    "uptake_tier": "medium",
+    "dataset_source": "https://midh.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via your State Horticulture Mission or MahaDBT.",
+    "mr": "राज्य फलोत्पादन अभियान किंवा महाडीबीटीवर अर्ज करा.",
+    "hi": "राज्य बागवानी मिशन या DBT पोर्टल से आवेदन करें।"
+  },
+  "official_url": "https://midh.gov.in/",
+  "guidelines_url": "https://midh.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round via State Horticulture Missions"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://midh.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

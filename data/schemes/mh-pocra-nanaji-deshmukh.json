@@ -1,0 +1,116 @@
+{
+  "id": "mh-pocra-nanaji-deshmukh",
+  "name": {
+    "en": "Nanaji Deshmukh Krishi Sanjivani Prakalp (PoCRA - Maharashtra)",
+    "mr": "नानाजी देशमुख कृषी संजीवनी प्रकल्प (PoCRA - महाराष्ट्र)",
+    "hi": "नानाजी देशमुख कृषि संजीवनी प्रकल्प (PoCRA - महाराष्ट्र)"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "irrigation",
+    "subsidy"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Department of Agriculture, Government of Maharashtra",
+  "description": {
+    "en": "Climate-resilient agriculture grants (50%–75%) for small/marginal farmers in notified drought-prone/saline project villages of Maharashtra.",
+    "mr": "महाराष्ट्रातील दुष्काळप्रवण प्रकल्प गावांमधील अल्पभूधारक शेतकऱ्यांना हवामान-अनुकूल शेतीसाठी ५०%–७५% अनुदान.",
+    "hi": "महाराष्ट्र के अधिसूचित सूखाग्रस्त गांवों में छोटे किसानों को जलवायु-अनुकूल खेती पर 50%–75% अनुदान।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "owns_land",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Owns cultivable agricultural land",
+          "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+          "hi": "स्वयं की कृषि योग्य भूमि है"
+        }
+      },
+      {
+        "field": "land_size_hectares",
+        "operator": "less_than_or_equal",
+        "value": 2,
+        "label": {
+          "en": "Small / Marginal farmer (landholding ≤ 2.0 hectares)",
+          "mr": "अल्प व अत्यल्प भूधारक शेतकरी (जमीन ≤ २.० हेक्टर)",
+          "hi": "लघु एवं सीमांत किसान (भूमि ≤ 2.0 हेक्टेयर)"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "subsidy_percent",
+    "calculation_method": "50%–75% subsidy on drip, shade net, farm pond, seed production & soil treatments",
+    "notes": {
+      "en": "Applicable in notified PoCRA project districts/villages; verify your village on mahapocra.gov.in.",
+      "mr": "फक्त अधिसूचित PoCRA प्रकल्प गावांसाठी लागू; mahapocra.gov.in वर गाव तपासा.",
+      "hi": "केवल अधिसूचित PoCRA गांवों के लिए; mahapocra.gov.in पर जांचें।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 200000,
+    "uptake_tier": "high",
+    "dataset_source": "https://mahapocra.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on dbt-ndksp.mahapocra.gov.in if your village is under PoCRA.",
+    "mr": "तुमचे गाव PoCRA अंतर्गत असल्यास dbt-ndksp.mahapocra.gov.in वर अर्ज करा.",
+    "hi": "यदि आपका गांव PoCRA में है तो dbt-ndksp.mahapocra.gov.in पर आवेदन करें।"
+  },
+  "official_url": "https://mahapocra.gov.in/",
+  "guidelines_url": "https://mahapocra.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Project district windows on mahapocra.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://mahapocra.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

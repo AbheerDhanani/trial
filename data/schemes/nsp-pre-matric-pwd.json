@@ -1,0 +1,124 @@
+{
+  "id": "nsp-pre-matric-pwd",
+  "name": {
+    "en": "Pre-Matric Scholarship for Students with Disabilities (DEPwD)",
+    "mr": "दिव्यांग विद्यार्थ्यांसाठी मॅट्रिकपूर्व शिष्यवृत्ती (DEPwD)",
+    "hi": "दिव्यांग छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति (DEPwD)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "pwd",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Department of Empowerment of Persons with Disabilities (DEPwD)",
+  "description": {
+    "en": "Supports students with ≥40% disability studying in Classes 9 and 10, independent of caste category.",
+    "mr": "किमान ४०% दिव्यांगत्व असलेल्या इ. ९वी–१०वी मधील सर्व प्रवर्गातील विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+    "hi": "कम से कम 40% दिव्यांगता वाले कक्षा 9–10 के सभी वर्ग के छात्रों के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": true,
+    "min_percentage": 40,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 250000,
+  "eligibility": {
+    "field": "education_level",
+    "operator": "in",
+    "value": [
+      "class_9_10"
+    ],
+    "label": {
+      "en": "Studying in Class 9 or Class 10",
+      "mr": "इयत्ता ९वी किंवा १०वी मध्ये शिक्षण घेत आहे",
+      "hi": "कक्षा 9 या कक्षा 10 में अध्ययनरत"
+    }
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 9000,
+    "min": 9000,
+    "max": 14600,
+    "frequency": "annual",
+    "calculation_method": "₹500/mo (Day Scholar) or ₹800/mo (Hosteller) for 12 mos + ₹1,000 books + ₹2,000–₹4,000 disability allowance",
+    "notes": {
+      "en": "Maintenance ₹500–₹800/month (12 mos) + ₹1,000 book grant + ₹2,000–₹4,000 disability allowance.",
+      "mr": "मासिक भत्ता ₹५००–₹८०० + ₹१,००० पुस्तक अनुदान + दिव्यांग भत्ता.",
+      "hi": "मासिक भत्ता ₹500–₹800 + ₹1,000 पुस्तक अनुदान + दिव्यांग भत्ता।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 45000,
+    "uptake_tier": "medium",
+    "dataset_source": "https://disabilityaffairs.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "UDID Card / Disability Certificate (≥ 40% benchmark disability)",
+      "mr": "UDID कार्ड / दिव्यांग प्रमाणपत्र (किमान ४०%)",
+      "hi": "UDID कार्ड / दिव्यांग प्रमाण पत्र (न्यूनतम 40%)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-11-30",
+    "status": "closed",
+    "typical_window": "June – November"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://disabilityaffairs.gov.in/",
+    "https://scholarships.gov.in/"
+  ]
+}

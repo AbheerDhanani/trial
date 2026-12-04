@@ -1,0 +1,141 @@
+{
+  "id": "nsp-top-class-sc",
+  "name": {
+    "en": "Central Sector Scholarship of Top Class Education for SC Students",
+    "mr": "SC विद्यार्थ्यांसाठी टॉप क्लास एज्युकेशन केंद्रीय शिष्यवृत्ती",
+    "hi": "SC छात्रों के लिए टॉप क्लास एजुकेशन केंद्रीय छात्रवृत्ति"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "merit"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "description": {
+    "en": "Supports SC students admitted to notified premier institutes (IITs, IIMs, NITs, AIIMS, NLUs, etc.) beyond Class 12.",
+    "mr": "IIT, IIM, NIT, AIIMS सारख्या अधिसूचित अग्रगण्य संस्थांमध्ये प्रवेशित SC विद्यार्थ्यांसाठी पूर्ण शुल्क शिष्यवृत्ती.",
+    "hi": "IIT, IIM, NIT, AIIMS जैसे अधिसूचित शीर्ष संस्थानों में प्रवेश पाने वाले SC छात्रों के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "SC"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 800000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "ug",
+          "pg",
+          "professional"
+        ],
+        "label": {
+          "en": "Enrolled in UG, PG, or Professional degree course",
+          "mr": "पदवी, पदव्युत्तर किंवा व्यावसायिक अभ्यासक्रमास प्रवेशित",
+          "hi": "स्नातक, स्नातकोत्तर या व्यावसायिक पाठ्यक्रम में नामांकित"
+        }
+      },
+      {
+        "field": "institution_type",
+        "operator": "equals",
+        "value": "premier_notified",
+        "label": {
+          "en": "Admitted to a notified Premier Institution (IIT/NIT/IIM/AIIMS/etc.)",
+          "mr": "अधिसूचित अग्रगण्य संस्थेत (IIT/NIT/IIM/AIIMS) प्रवेश",
+          "hi": "अधिसूचित प्रमुख संस्थान (IIT/NIT/IIM/AIIMS) में प्रवेश"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 200000,
+    "min": 36000,
+    "max": 200000,
+    "frequency": "annual",
+    "calculation_method": "Full tuition fee up to ₹2,00,000/yr (private) + ₹3,000/month living + ₹5,000 books + ₹45,000 one-time computer",
+    "notes": {
+      "en": "Full tuition fee reimbursement (capped at ₹2 lakh/yr in private institutes), ₹3,000/month living allowance, ₹5,000/yr books, ₹45,000 computer.",
+      "mr": "खाजगी संस्थेत ₹२ लाखापर्यंत संपूर्ण शुल्क, ₹३,०००/महिना निर्वाह भत्ता, पुस्तके व संगणक भत्ता.",
+      "hi": "पूर्ण ट्यूशन शुल्क (निजी में ₹2 लाख/वर्ष तक), ₹3,000/माह भत्ता, पुस्तक एवं कंप्यूटर अनुदान।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 21000,
+    "uptake_tier": "medium",
+    "dataset_source": "https://socialjustice.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-12-31",
+    "status": "open",
+    "typical_window": "June – December"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://socialjustice.gov.in/"
+  ]
+}

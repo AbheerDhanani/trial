@@ -1,0 +1,101 @@
+{
+  "id": "pm-kusum",
+  "name": {
+    "en": "PM-KUSUM (Standalone Solar Pumps & Grid Pump Solarization)",
+    "mr": "PM-KUSUM (सोलर कृषी पंप व पंप सौरऊर्जीकरण)",
+    "hi": "PM-KUSUM (सोलर कृषि पंप एवं पंप सौरीकरण)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "solar",
+    "subsidy"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "description": {
+    "en": "Subsidizes standalone off-grid solar agriculture water pumps and solarization of existing grid-connected pumps.",
+    "mr": "शेतकऱ्यांना सौर कृषी पंप बसवण्यासाठी केंद्र व राज्य सरकारकडून अनुदान.",
+    "hi": "किसानों को सोलर कृषि पंप लगाने और मौजूदा पंपों के सौरीकरण पर सब्सिडी।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "owns_land",
+    "operator": "boolean",
+    "value": true,
+    "label": {
+      "en": "Owns cultivable agricultural land",
+      "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+      "hi": "स्वयं की कृषि योग्य भूमि है"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "subsidy_percent",
+    "calculation_method": "30% Central + ≥30% State subsidy (60%+ total subsidy; up to 90%+ in certain states/categories)",
+    "notes": {
+      "en": "60% combined Central+State subsidy (30% CFA + 30% State); remaining covered via bank loan/farmer share.",
+      "mr": "एकूण ६०% पर्यंत केंद्र व राज्य अनुदान (राज्यानुसार अधिक सवलत).",
+      "hi": "कुल 60% तक केंद्र व राज्य सब्सिडी (राज्यानुसार अतिरिक्त छूट)।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 500000,
+    "uptake_tier": "high",
+    "dataset_source": "https://pmkusum.mnre.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply only through your official state implementing portal listed on pmkusum.mnre.gov.in (beware of fake sites).",
+    "mr": "pmkusum.mnre.gov.in वर दिलेल्या अधिकृत राज्य पोर्टलवरूनच अर्ज करा.",
+    "hi": "pmkusum.mnre.gov.in पर सूचीबद्ध आधिकारिक राज्य पोर्टल से ही आवेदन करें।"
+  },
+  "official_url": "https://pmkusum.mnre.gov.in/",
+  "guidelines_url": "https://pmkusum.mnre.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "State-wise quota windows on state energy/MSEDCL portals"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://pmkusum.mnre.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "nbhm-beekeeping",
+  "name": {
+    "en": "National Beekeeping & Honey Mission (NBHM)",
+    "mr": "राष्ट्रीय मधमाशी पालन व मध अभियान (NBHM)",
+    "hi": "राष्ट्रीय मधुमक्खी पालन एवं शहद मिशन (NBHM)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "subsidy",
+    "horticulture"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Ministry of Agriculture & Farmers Welfare (NBB)",
+  "description": {
+    "en": "Provides training and financial assistance for bee boxes, colonies, and honey extraction kits to boost crop pollination & farmer income.",
+    "mr": "मधमाशी पेट्या, प्रशिक्षण व मध काढणी यंत्रांसाठी शेतकऱ्यांना आर्थिक सहाय्य.",
+    "hi": "मधुमक्खी बक्से, प्रशिक्षण और शहद निकालने के उपकरणों पर सहायता।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "OR",
+    "rules": [
+      {
+        "field": "owns_land",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Owns cultivable agricultural land",
+          "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+          "hi": "स्वयं की कृषि योग्य भूमि है"
+        }
+      },
+      {
+        "field": "tenant_farmer",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Rural / landless farmer trained in beekeeping",
+          "mr": "मधुमक्षिका पालन प्रशिक्षित ग्रामीण शेतकरी",
+          "hi": "मधुमक्खी पालन प्रशिक्षित ग्रामीण किसान"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "subsidy_percent",
+    "calculation_method": "Subsidized bee boxes, colonies & honey equipment per NBB norms",
+    "notes": {
+      "en": "Check nbb.gov.in / Madhukranti portal for active state cluster grants.",
+      "mr": "तपशीलासाठी nbb.gov.in / मधुक्रांती पोर्टल पहा.",
+      "hi": "विवरण के लिए nbb.gov.in / मधुक्रांति पोर्टल देखें।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 25000,
+    "uptake_tier": "medium",
+    "dataset_source": "https://nbb.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Register on Madhukranti Portal (madhukranti.in) / nbb.gov.in.",
+    "mr": "madhukranti.in / nbb.gov.in वर नोंदणी करा.",
+    "hi": "madhukranti.in / nbb.gov.in पर पंजीकरण करें।"
+  },
+  "official_url": "https://nbb.gov.in/",
+  "guidelines_url": "https://nbb.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Check nbb.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://nbb.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

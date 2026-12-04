@@ -1,0 +1,131 @@
+{
+  "id": "od-kalia",
+  "name": {
+    "en": "KALIA (Krushak Assistance for Livelihood and Income Augmentation - Odisha)",
+    "mr": "कालिया शेतकरी सहाय्य योजना (ओडिशा)",
+    "hi": "कालिया किसान सहायता योजना (ओडिशा)"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "general",
+    "income"
+  ],
+  "benefit_type": "grant",
+  "ministry": "Department of Agriculture & Farmers’ Empowerment, Odisha",
+  "description": {
+    "en": "Financial support for small/marginal cultivators and landless agricultural households in Odisha.",
+    "mr": "ओडिशातील अल्पभूधारक व भूमिहीन शेतमजुरांसाठी थेट आर्थिक मदत.",
+    "hi": "ओडिशा के लघु/सीमांत किसानों एवं भूमिहीन कृषि परिवारों के लिए वित्तीय सहायता।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "OR",
+    "rules": [
+      {
+        "operator": "AND",
+        "rules": [
+          {
+            "field": "owns_land",
+            "operator": "boolean",
+            "value": true,
+            "label": {
+              "en": "Owns cultivable agricultural land",
+              "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+              "hi": "स्वयं की कृषि योग्य भूमि है"
+            }
+          },
+          {
+            "field": "land_size_hectares",
+            "operator": "less_than_or_equal",
+            "value": 2,
+            "label": {
+              "en": "Small / Marginal farmer (landholding ≤ 2.0 hectares)",
+              "mr": "अल्प व अत्यल्प भूधारक शेतकरी (जमीन ≤ २.० हेक्टर)",
+              "hi": "लघु एवं सीमांत किसान (भूमि ≤ 2.0 हेक्टेयर)"
+            }
+          }
+        ]
+      },
+      {
+        "field": "tenant_farmer",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Landless agricultural household",
+          "mr": "भूमिहीन शेतमजूर कुटुंब",
+          "hi": "भूमिहीन कृषि परिवार"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 4000,
+    "min": 4000,
+    "max": 12500,
+    "frequency": "annual",
+    "calculation_method": "₹4,000/yr cultivation support (₹2,000 Kharif + ₹2,000 Rabi) or ₹12,500 livelihood support",
+    "notes": {
+      "en": "Check kaliaportal.odisha.gov.in for updated CM-Kisan / KALIA convergence rates.",
+      "mr": "अद्ययावत रकमेसाठी kaliaportal.odisha.gov.in तपासा.",
+      "hi": "अद्यतन दरों के लिए kaliaportal.odisha.gov.in देखें।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 4500000,
+    "uptake_tier": "very_high",
+    "dataset_source": "https://www.myscheme.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via kaliaportal.odisha.gov.in.",
+    "mr": "kaliaportal.odisha.gov.in वर अर्ज करा.",
+    "hi": "kaliaportal.odisha.gov.in पर आवेदन करें।"
+  },
+  "official_url": "https://kaliaportal.odisha.gov.in/",
+  "guidelines_url": "https://kaliaportal.odisha.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Portal-based verification"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://kaliaportal.odisha.gov.in/"
+  ]
+}

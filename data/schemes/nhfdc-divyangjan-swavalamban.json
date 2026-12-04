@@ -1,0 +1,101 @@
+{
+  "id": "nhfdc-divyangjan-swavalamban",
+  "name": {
+    "en": "Divyangjan Swavalamban Yojana (NHFDC Concessional Loan)",
+    "mr": "दिव्यांगजन स्वावलंबन योजना (NHFDC सवलतीचे कर्ज)",
+    "hi": "दिव्यांगजन स्वावलंबन योजना (NHFDC रियायती ऋण)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "pwd",
+    "loan"
+  ],
+  "benefit_type": "loan",
+  "ministry": "Ministry of Social Justice and Empowerment (NHFDC)",
+  "description": {
+    "en": "Concessional credit through State Channelizing Agencies for persons with ≥40% disability for agriculture-allied, dairy, or rural self-employment.",
+    "mr": "≥४०% दिव्यांग व्यक्तींना शेतीपूरक, दुग्धव्यवसाय किंवा स्वयंरोजगारासाठी सवलतीच्या व्याजदरात कर्ज.",
+    "hi": "≥40% दिव्यांग व्यक्तियों को कृषि-संबद्ध, डेयरी या स्व-रोजगार हेतु रियायती ऋण।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": true,
+    "min_percentage": 40,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "is_pwd",
+    "operator": "boolean",
+    "value": true,
+    "label": {
+      "en": "Person with ≥40% disability",
+      "mr": "किमान ४०% दिव्यांग व्यक्ती",
+      "hi": "न्यूनतम 40% दिव्यांग व्यक्ति"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 5000000,
+    "min": null,
+    "max": 5000000,
+    "frequency": "one-time",
+    "calculation_method": "Concessional term loan up to ₹50 lakh (4%–9% interest, 1% rebate for women)",
+    "notes": {
+      "en": "Concessional loan (not a cash grant); covers agri-allied/small business activities with 1% interest rebate for women.",
+      "mr": "सवलतीचे मुदत कर्ज (रोख अनुदान नाही).",
+      "hi": "रियायती सावधि ऋण (नकद अनुदान नहीं)।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 15000,
+    "uptake_tier": "specialized",
+    "dataset_source": "https://www.nhfdc.nic.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "UDID Card / Disability Certificate (≥ 40% benchmark disability)",
+      "mr": "UDID कार्ड / दिव्यांग प्रमाणपत्र (किमान ४०%)",
+      "hi": "UDID कार्ड / दिव्यांग प्रमाण पत्र (न्यूनतम 40%)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via State Channelizing Agency (SCA) or nhfdc.nic.in.",
+    "mr": "राज्य चॅनलायझिंग एजन्सी किंवा nhfdc.nic.in वर अर्ज करा.",
+    "hi": "राज्य चैनलाइजिंग एजेंसी या nhfdc.nic.in से आवेदन करें।"
+  },
+  "official_url": "https://www.nhfdc.nic.in/",
+  "guidelines_url": "https://www.nhfdc.nic.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round via State Channelizing Agencies"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.nhfdc.nic.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

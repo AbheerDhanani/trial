@@ -1,0 +1,134 @@
+{
+  "id": "nsp-post-matric-sc",
+  "name": {
+    "en": "Post-Matric Scholarship for SC Students (PMS-SC)",
+    "mr": "अनुसूचित जाती (SC) विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती (PMS-SC)",
+    "hi": "अनुसूचित जाति (SC) छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति (PMS-SC)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "description": {
+    "en": "Provides tuition fee reimbursement and academic allowance for SC students pursuing post-matriculation studies.",
+    "mr": "इयत्ता ११वी पुढील शिक्षणासाठी SC विद्यार्थ्यांना शिक्षण शुल्क व निर्वाह भत्ता मिळतो.",
+    "hi": "कक्षा 11 और उससे ऊपर की पढ़ाई के लिए SC छात्रों को ट्यूशन शुल्क और भत्ता प्रदान करती है।"
+  },
+  "eligible_castes": [
+    "SC"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 250000,
+  "eligibility": {
+    "field": "education_level",
+    "operator": "in",
+    "value": [
+      "class_11_12",
+      "iti_diploma",
+      "ug",
+      "pg",
+      "phd",
+      "professional"
+    ],
+    "label": {
+      "en": "Studying in Class 11 or higher (Post-Matric / ITI / UG / PG / PhD)",
+      "mr": "इयत्ता ११वी किंवा उच्च शिक्षण (मॅट्रिकोत्तर / ITI / पदवी / पदव्युत्तर)",
+      "hi": "कक्षा 11 या उच्च स्तर (पोस्ट-मैट्रिक / ITI / स्नातक / स्नातकोत्तर)"
+    }
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": null,
+    "min": 2500,
+    "max": 13500,
+    "frequency": "annual",
+    "calculation_method": "Compulsory non-refundable fees + academic allowance based on course group & hostel status",
+    "notes": {
+      "en": "Covers compulsory non-refundable fees plus annual academic allowance (₹2,500–₹13,500 depending on course group).",
+      "mr": "अनिवार्य शिक्षण शुल्क परतफेड अधिक अभ्यासक्रमानुसार ₹२,५०० ते ₹१३,५०० वार्षिक भत्ता.",
+      "hi": "अनिवार्य शुल्क प्रतिपूर्ति और पाठ्यक्रम समूह के अनुसार ₹2,500–₹13,500 वार्षिक शैक्षणिक भत्ता।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 6000000,
+    "uptake_tier": "very_high",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-12-31",
+    "status": "open",
+    "typical_window": "June – December"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://scholarships.gov.in/",
+    "https://socialjustice.gov.in/"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "nfsc-sc-fellowship",
+  "name": {
+    "en": "National Fellowship for Scheduled Caste Students (NFSC)",
+    "mr": "अनुसूचित जाती विद्यार्थ्यांसाठी राष्ट्रीय फेलोशिप (NFSC)",
+    "hi": "अनुसूचित जाति के छात्रों के लिए राष्ट्रीय फेलोशिप (NFSC)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "merit"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "description": {
+    "en": "Fellowship for SC candidates pursuing M.Phil / Ph.D. degrees in Indian universities/institutions.",
+    "mr": "भारतातील विद्यापीठांमध्ये M.Phil / Ph.D. करणाऱ्या SC संशोधकांसाठी राष्ट्रीय फेलोशिप.",
+    "hi": "भारतीय विश्वविद्यालयों में M.Phil / Ph.D. करने वाले SC शोधार्थियों के लिए राष्ट्रीय फेलोशिप।"
+  },
+  "eligible_castes": [
+    "SC"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "education_level",
+    "operator": "in",
+    "value": [
+      "phd"
+    ],
+    "label": {
+      "en": "Enrolled in full-time M.Phil / Ph.D. research",
+      "mr": "पूर्णवेळ M.Phil / Ph.D. संशोधनास प्रवेशित",
+      "hi": "पूर्णकालिक M.Phil / Ph.D. शोध में नामांकित"
+    }
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 37000,
+    "min": 37000,
+    "max": 42000,
+    "frequency": "monthly",
+    "calculation_method": "JRF/SRF monthly fellowship as per UGC norms + contingency + HRA",
+    "notes": {
+      "en": "Monthly JRF/SRF fellowship (as per UGC revised norms) plus annual contingency & HRA. Check official portal for current slab.",
+      "mr": "UGC नियमांनुसार मासिक JRF/SRF फेलोशिप अधिक वार्षिक आकस्मिक अनुदान आणि HRA.",
+      "hi": "UGC मानदंडों के अनुसार मासिक JRF/SRF फेलोशिप, आकस्मिक अनुदान और HRA।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 2000,
+    "uptake_tier": "specialized",
+    "dataset_source": "https://socialjustice.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Qualify UGC-NET/CSIR-NET and apply via the UGC/NFSC portal or scholarships.gov.in as notified.",
+    "mr": "UGC-NET/CSIR-NET उत्तीर्ण होऊन अधिसूचनेनुसार UGC/NFSC पोर्टलवरून अर्ज करा.",
+    "hi": "UGC-NET/CSIR-NET उत्तीर्ण करें और अधिसूचना के अनुसार UGC/NFSC पोर्टल से आवेदन करें।"
+  },
+  "official_url": "https://socialjustice.gov.in/",
+  "guidelines_url": "https://socialjustice.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "After UGC-NET/CSIR-NET cycle declarations"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://socialjustice.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

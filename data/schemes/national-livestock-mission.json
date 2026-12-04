@@ -1,0 +1,103 @@
+{
+  "id": "national-livestock-mission",
+  "name": {
+    "en": "National Livestock Mission (NLM - Entrepreneurship & Fodder)",
+    "mr": "राष्ट्रीय पशुधन अभियान (NLM - शेळी/मेंढी/कुक्कुटपालन अनुदान)",
+    "hi": "राष्ट्रीय पशुधन मिशन (NLM - बकरी/भेड़/मुर्गी पालन सब्सिडी)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "livestock",
+    "subsidy"
+  ],
+  "benefit_type": "subsidy",
+  "ministry": "Department of Animal Husbandry and Dairying",
+  "description": {
+    "en": "Provides 50% capital subsidy to rural entrepreneurs/farmers for goat, sheep, piggery, poultry breeder farms, and fodder units.",
+    "mr": "शेळीपालन, मेंढीपालन, कुक्कुटपालन व चारा प्रकल्पांसाठी ५०% भांडवली अनुदान.",
+    "hi": "बकरी, भेड़, सूअर, मुर्गी पालन और चारा इकाइयों के लिए 50% पूंजीगत सब्सिडी।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "crop_types",
+    "operator": "contains_any",
+    "value": [
+      "dairy_livestock"
+    ],
+    "label": {
+      "en": "Engaged in / planning livestock, dairy, or poultry farming",
+      "mr": "पशुपालन / दुग्धव्यवसाय / कुक्कुटपालन इच्छुक",
+      "hi": "पशुपालन / डेयरी / मुर्गी पालन से जुड़े किसान"
+    }
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": 5000000,
+    "frequency": "subsidy_percent",
+    "calculation_method": "50% capital subsidy (up to ₹10L–₹50L depending on unit size)",
+    "notes": {
+      "en": "50% capital subsidy on approved project cost; requires bank loan tie-up or self-financing.",
+      "mr": "प्रकल्प खर्चाच्या ५०% भांडवली अनुदान.",
+      "hi": "स्वीकृत परियोजना लागत पर 50% पूंजीगत सब्सिडी।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 20000,
+    "uptake_tier": "medium",
+    "dataset_source": "https://nlm.udyamimitra.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply online via nlm.udyamimitra.in with project DPR.",
+    "mr": "nlm.udyamimitra.in वर प्रकल्प अहवालासह अर्ज करा.",
+    "hi": "nlm.udyamimitra.in पर DPR के साथ ऑनलाइन आवेदन करें।"
+  },
+  "official_url": "https://nlm.udyamimitra.in/",
+  "guidelines_url": "https://nlm.udyamimitra.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round online DPR submission"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://nlm.udyamimitra.in/"
+  ]
+}

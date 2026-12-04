@@ -1,0 +1,119 @@
+{
+  "id": "nfpwd-fellowship",
+  "name": {
+    "en": "National Fellowship for Persons with Disabilities (NFPwD)",
+    "mr": "दिव्यांग व्यक्तींसाठी राष्ट्रीय फेलोशिप (NFPwD)",
+    "hi": "दिव्यांग व्यक्तियों के लिए राष्ट्रीय फेलोशिप (NFPwD)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "pwd",
+    "merit"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Department of Empowerment of Persons with Disabilities (DEPwD)",
+  "description": {
+    "en": "Provides M.Phil and Ph.D. research fellowships to candidates with ≥40% disability with no income cap.",
+    "mr": "उत्पन्न मर्यादेशिवाय M.Phil व Ph.D. करणाऱ्या ≥४०% दिव्यांग संशोधकांसाठी राष्ट्रीय फेलोशिप.",
+    "hi": "बिना आय सीमा के M.Phil और Ph.D. करने वाले ≥40% दिव्यांग शोधार्थियों के लिए राष्ट्रीय फेलोशिप।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": true,
+    "min_percentage": 40,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "field": "education_level",
+    "operator": "in",
+    "value": [
+      "phd"
+    ],
+    "label": {
+      "en": "Enrolled in full-time M.Phil / Ph.D. research",
+      "mr": "पूर्णवेळ M.Phil / Ph.D. संशोधनास प्रवेशित",
+      "hi": "पूर्णकालिक M.Phil / Ph.D. शोध में नामांकित"
+    }
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 37000,
+    "min": 37000,
+    "max": 42000,
+    "frequency": "monthly",
+    "calculation_method": "UGC JRF/SRF rate + contingency + escort/reader allowance ₹2,000/mo + HRA",
+    "notes": {
+      "en": "UGC-rate JRF/SRF monthly fellowship + escort/reader allowance + contingency + HRA.",
+      "mr": "UGC दराने मासिक फेलोशिप + मदतनीस भत्ता + आकस्मिक अनुदान.",
+      "hi": "UGC दर पर मासिक फेलोशिप + रीडर/एस्कॉर्ट भत्ता + आकस्मिक अनुदान।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 200,
+    "uptake_tier": "specialized",
+    "dataset_source": "https://disabilityaffairs.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "UDID Card / Disability Certificate (≥ 40% benchmark disability)",
+      "mr": "UDID कार्ड / दिव्यांग प्रमाणपत्र (किमान ४०%)",
+      "hi": "UDID कार्ड / दिव्यांग प्रमाण पत्र (न्यूनतम 40%)"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via UGC / NFPwD portal after qualifying UGC-NET/CSIR-NET.",
+    "mr": "UGC-NET उत्तीर्ण झाल्यानंतर UGC/NFPwD पोर्टलवर अर्ज करा.",
+    "hi": "UGC-NET उत्तीर्ण करने के बाद UGC/NFPwD पोर्टल पर आवेदन करें।"
+  },
+  "official_url": "https://disabilityaffairs.gov.in/",
+  "guidelines_url": "https://disabilityaffairs.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "After UGC-NET result cycle"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://disabilityaffairs.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

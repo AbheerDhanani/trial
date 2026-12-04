@@ -1,0 +1,126 @@
+{
+  "id": "pm-kisan-maandhan",
+  "name": {
+    "en": "Pradhan Mantri Kisan Maan-Dhan Yojana (PM-KMY)",
+    "mr": "प्रधानमंत्री किसान मानधन पेन्शन योजना (PM-KMY)",
+    "hi": "प्रधानमंत्री किसान मानधन पेंशन योजना (PM-KMY)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "pension",
+    "income"
+  ],
+  "benefit_type": "pension",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "description": {
+    "en": "Voluntary contributory pension providing assured ₹3,000/month after age 60 to small and marginal farmers aged 18–40.",
+    "mr": "१८ ते ४० वयोगटातील अल्प व अत्यल्प भूधारक शेतकऱ्यांना वयाच्या ६० वर्षांनंतर दरमहा ₹३,००० पेन्शन.",
+    "hi": "18–40 वर्ष के लघु/सीमांत किसानों को 60 वर्ष की आयु के बाद ₹3,000/माह सुनिश्चित पेंशन।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": 40
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "owns_land",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Owns cultivable agricultural land",
+          "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+          "hi": "स्वयं की कृषि योग्य भूमि है"
+        }
+      },
+      {
+        "field": "land_size_hectares",
+        "operator": "less_than_or_equal",
+        "value": 2,
+        "label": {
+          "en": "Small / Marginal farmer (landholding ≤ 2.0 hectares)",
+          "mr": "अल्प व अत्यल्प भूधारक शेतकरी (जमीन ≤ २.० हेक्टर)",
+          "hi": "लघु एवं सीमांत किसान (भूमि ≤ 2.0 हेक्टेयर)"
+        }
+      },
+      {
+        "field": "has_aadhaar_bank",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Aadhaar-seeded bank account (DBT ready)",
+          "mr": "आधारशी जोडलेले बँक खाते आहे",
+          "hi": "आधार से जुड़ा बैंक खाता है"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 3000,
+    "min": 3000,
+    "max": 3000,
+    "frequency": "monthly",
+    "calculation_method": "₹3,000/month pension from age 60 (matching Govt contribution to monthly ₹55–₹200 deposit)",
+    "notes": {
+      "en": "₹3,000/month assured pension after turning 60 (requires monthly contribution matched equally by Government).",
+      "mr": "वयाच्या ६० नंतर दरमहा ₹३,००० पेन्शन; सरकारचे सममूल्य योगदान.",
+      "hi": "60 वर्ष की आयु के बाद ₹3,000/माह पेंशन; सरकार का बराबर योगदान।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 2300000,
+    "uptake_tier": "high",
+    "dataset_source": "https://maandhan.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Enroll at nearest Common Service Centre (CSC) or maandhan.in.",
+    "mr": "जवळच्या CSC केंद्रावर किंवा maandhan.in वर नोंदणी करा.",
+    "hi": "नजदीकी CSC केंद्र या maandhan.in पर नामांकन करें।"
+  },
+  "official_url": "https://maandhan.in/",
+  "guidelines_url": "https://maandhan.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round enrollment"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://maandhan.in/",
+    "https://agriwelfare.gov.in/"
+  ]
+}

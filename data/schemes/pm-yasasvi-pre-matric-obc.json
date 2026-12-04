@@ -1,0 +1,127 @@
+{
+  "id": "pm-yasasvi-pre-matric-obc",
+  "name": {
+    "en": "PM-YASASVI Pre-Matric Scholarship for OBC, EBC and DNT Students",
+    "mr": "PM-YASASVI OBC, EBC आणि DNT विद्यार्थ्यांसाठी मॅट्रिकपूर्व शिष्यवृत्ती",
+    "hi": "PM-YASASVI OBC, EBC और DNT छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "description": {
+    "en": "Supports OBC, EBC, and DNT students in Classes 9 and 10 studying full-time in government/recognized schools.",
+    "mr": "इयत्ता ९वी–१०वी मध्ये शिकणाऱ्या OBC, EBC आणि DNT विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+    "hi": "कक्षा 9–10 में पढ़ने वाले OBC, EBC और DNT छात्रों के लिए छात्रवृत्ति।"
+  },
+  "eligible_castes": [
+    "OBC",
+    "EBC",
+    "DNT",
+    "VJNT"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 250000,
+  "eligibility": {
+    "field": "education_level",
+    "operator": "in",
+    "value": [
+      "class_9_10"
+    ],
+    "label": {
+      "en": "Studying in Class 9 or Class 10",
+      "mr": "इयत्ता ९वी किंवा १०वी मध्ये शिक्षण घेत आहे",
+      "hi": "कक्षा 9 या कक्षा 10 में अध्ययनरत"
+    }
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 4000,
+    "min": 4000,
+    "max": 4000,
+    "frequency": "annual",
+    "calculation_method": "Consolidated annual scholarship ₹4,000 for Classes 9–10",
+    "notes": {
+      "en": "Consolidated academic allowance of ₹4,000 per annum (confirm state share & rates on NSP/state portal).",
+      "mr": "वार्षिक ₹४,००० एकत्रित शैक्षणिक भत्ता (अधिकृत पोर्टलवर खात्री करा).",
+      "hi": "₹4,000 प्रति वर्ष समेकित शैक्षणिक भत्ता (आधिकारिक पोर्टल पर पुष्टि करें)।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 1800000,
+    "uptake_tier": "high",
+    "dataset_source": "https://socialjustice.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Generate your 14-digit OTR on scholarships.gov.in, log in, fill the application form, upload documents, and submit for institute verification.",
+    "mr": "scholarships.gov.in वर १४-अंकी OTR तयार करा, लॉगिन करून अर्ज भरा, कागदपत्रे अपलोड करा आणि संस्थेकडून पडताळणी करून घ्या.",
+    "hi": "scholarships.gov.in पर अपना 14-अंकीय OTR बनाएं, लॉगिन करके फॉर्म भरें, दस्तावेज़ अपलोड करें और संस्थान से सत्यापन कराएं।"
+  },
+  "official_url": "https://scholarships.gov.in/",
+  "guidelines_url": "https://scholarships.gov.in/",
+  "application_window": {
+    "open_date": "2026-06-01",
+    "close_date": "2026-11-30",
+    "status": "closed",
+    "typical_window": "June – November"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://socialjustice.gov.in/",
+    "https://www.myscheme.gov.in/"
+  ]
+}

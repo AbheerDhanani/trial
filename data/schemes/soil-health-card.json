@@ -1,0 +1,110 @@
+{
+  "id": "soil-health-card",
+  "name": {
+    "en": "Soil Health Card Scheme",
+    "mr": "मृदा आरोग्य पत्रिका योजना (Soil Health Card)",
+    "hi": "मृदा स्वास्थ्य कार्ड योजना (Soil Health Card)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "farmer",
+  "sub_categories": [
+    "general"
+  ],
+  "benefit_type": "advisory",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "description": {
+    "en": "Provides free soil nutrient testing and crop-wise fertilizer dosage recommendations to improve yield and reduce input cost.",
+    "mr": "मातीतील अन्नद्रव्यांची तपासणी व पिकानुसार खतांच्या योग्य मात्रेची मोफत शिफारस.",
+    "hi": "मिट्टी के पोषक तत्वों की जांच और फसल-वार उर्वरक सिफारिश प्रदान करती है।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": 18,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "OR",
+    "rules": [
+      {
+        "field": "owns_land",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Owns cultivable agricultural land",
+          "mr": "स्वतःची लागवडीयोग्य शेतजमीन आहे",
+          "hi": "स्वयं की कृषि योग्य भूमि है"
+        }
+      },
+      {
+        "field": "tenant_farmer",
+        "operator": "boolean",
+        "value": true,
+        "label": {
+          "en": "Cultivator / tenant farmer",
+          "mr": "शेतकरी / बटईदार",
+          "hi": "कृषक / बटाईदार"
+        }
+      }
+    ]
+  },
+  "exclusions": [],
+  "benefit": {
+    "amount": 0,
+    "min": 0,
+    "max": 0,
+    "frequency": "one-time",
+    "calculation_method": "Free soil sampling, lab analysis & nutrient card",
+    "notes": {
+      "en": "Free soil testing & nutrient advisory report (non-cash service).",
+      "mr": "मोफत माती परीक्षण व खत व्यवस्थापन सल्ला.",
+      "hi": "मुफ्त मिट्टी परीक्षण और पोषक तत्व सलाह।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 22000000,
+    "uptake_tier": "very_high",
+    "dataset_source": "https://soilhealth.dac.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Land Records (7/12, 8-A Extract / Khatauni / RoR)",
+      "mr": "जमिनीचा उतारा (७/१२ आणि ८-अ उतारा)",
+      "hi": "भूमि अभिलेख (खतौनी / 7/12 / RoR)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Contact your Gram Panchayat / Krishi Vigyan Kendra / State Agriculture Department or soilhealth.dac.gov.in.",
+    "mr": "ग्रामपंचायत, कृषी विज्ञान केंद्र किंवा soilhealth.dac.gov.in वर संपर्क साधा.",
+    "hi": "ग्राम पंचायत, कृषि विज्ञान केंद्र या soilhealth.dac.gov.in से संपर्क करें।"
+  },
+  "official_url": "https://soilhealth.dac.gov.in/",
+  "guidelines_url": "https://soilhealth.dac.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "ongoing",
+    "typical_window": "Year-round via soil testing labs"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://soilhealth.dac.gov.in/",
+    "https://agriwelfare.gov.in/"
+  ]
+}

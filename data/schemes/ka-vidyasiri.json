@@ -1,0 +1,152 @@
+{
+  "id": "ka-vidyasiri",
+  "name": {
+    "en": "Vidyasiri Food and Accommodation Scholarship (Karnataka)",
+    "mr": "विद्यासिरी भोजन व निवास शिष्यवृत्ती (कर्नाटक)",
+    "hi": "विद्यासिरी भोजन एवं आवास छात्रवृत्ति (कर्नाटक)"
+  },
+  "level": "state",
+  "state": "Karnataka",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Backward Classes Welfare Department, Government of Karnataka",
+  "description": {
+    "en": "Provides ₹1,500/month food and lodging assistance to eligible post-matric students in Karnataka not staying in government hostels.",
+    "mr": "शासकीय वसतिगृहात न राहणाऱ्या कर्नाटकमधील मॅट्रिकोत्तर विद्यार्थ्यांसाठी ₹१,५००/महिना भोजन व निवास मदत.",
+    "hi": "सरकारी छात्रावास में न रहने वाले कर्नाटक के पोस्ट-मैट्रिक छात्रों को ₹1,500/माह सहायता।"
+  },
+  "eligible_castes": [
+    "OBC",
+    "SC",
+    "ST",
+    "EBC"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 250000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "class_11_12",
+          "iti_diploma",
+          "ug",
+          "pg",
+          "phd",
+          "professional"
+        ],
+        "label": {
+          "en": "Studying in Class 11 or higher (Post-Matric / ITI / UG / PG / PhD)",
+          "mr": "इयत्ता ११वी किंवा उच्च शिक्षण (मॅट्रिकोत्तर / ITI / पदवी / पदव्युत्तर)",
+          "hi": "कक्षा 11 या उच्च स्तर (पोस्ट-मैट्रिक / ITI / स्नातक / स्नातकोत्तर)"
+        }
+      },
+      {
+        "field": "hostel_status",
+        "operator": "equals",
+        "value": "hosteller",
+        "label": {
+          "en": "Living away from home (not in govt hostel)",
+          "mr": "घरापासून दूर राहणारे विद्यार्थी",
+          "hi": "घर से दूर रहने वाले छात्र"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 15000,
+    "min": 15000,
+    "max": 15000,
+    "frequency": "annual",
+    "calculation_method": "₹1,500 per month for 10 months (₹15,000/year)",
+    "notes": {
+      "en": "₹1,500/month for 10 academic months via Karnataka State Scholarship Portal (SSP).",
+      "mr": "१० महिन्यांसाठी ₹१,५००/महिना (SSP पोर्टलद्वारे).",
+      "hi": "10 माह के लिए ₹1,500/माह (SSP पोर्टल द्वारा)।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 200000,
+    "uptake_tier": "high",
+    "dataset_source": "https://www.myscheme.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "State Domicile Certificate",
+      "mr": "रहिवासी दाखला (Domicile)",
+      "hi": "निवास प्रमाण पत्र (Domicile)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on Karnataka State Scholarship Portal (ssp.postmatric.karnataka.gov.in).",
+    "mr": "कर्नाटक SSP पोर्टलवर ऑनलाइन अर्ज करा.",
+    "hi": "कर्नाटक SSP पोर्टल पर आवेदन करें।"
+  },
+  "official_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "guidelines_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Check ssp.postmatric.karnataka.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.myscheme.gov.in/",
+    "https://ssp.postmatric.karnataka.gov.in/"
+  ]
+}
